@@ -2,8 +2,6 @@
 
 A **typing speed test** web app written in Typescript.
 
-Access the web app here **Link to the deployed app**
-
 ## Description
 
 Test and practice your typing speed with **Type the Script**.
@@ -11,6 +9,16 @@ Test and practice your typing speed with **Type the Script**.
 Multiple modes available to provide you with casual and challenging typing exercises.
 
 There is no leaderboard for this app. You are your sole opponent.
+
+## Project Status
+
+This project is currently in development. Features may be incomplete and subject to change.
+
+
+## Deployment Status
+
+This project has not been deployed yet. It is currently under development and not available for public use.
+
 
 ## Table of Contents
 - [Usage](#usage)
